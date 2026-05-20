@@ -1,0 +1,1069 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='daikibo-telemetry-data' inline='true' name='federated.0mnqosp1nxgh7p11igjuw1588rs1' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='daikibo-telemetry-data' name='semistructpassivestore-direct.18dvolu1yghdc013e3ss51agsl09'>
+            <connection class='semistructpassivestore-direct' directory='C:/Users/aj149/Downloads' filename='daikibo-telemetry-data.json' password='' server=''>
+              <semistruct-schemas>
+                <semistruct-schema table='[daikibo-telemetry-data.json]'>
+                  <map key='data' value='true' />
+                  <map key='location' value='true' />
+                  <map key='{root}' value='true' />
+                </semistruct-schema>
+              </semistruct-schemas>
+            </connection>
+          </named-connection>
+        </named-connections>
+        <relation connection='semistructpassivestore-direct.18dvolu1yghdc013e3ss51agsl09' name='daikibo-telemetry-data.json' table='[daikibo-telemetry-data.json]' type='table' />
+        <cols>
+          <map key='[Document Index (generated)]' value='[daikibo-telemetry-data.json].[Document Index (generated)]' />
+          <map key='[area]' value='[daikibo-telemetry-data.json].[location.area]' />
+          <map key='[city]' value='[daikibo-telemetry-data.json].[location.city]' />
+          <map key='[country]' value='[daikibo-telemetry-data.json].[location.country]' />
+          <map key='[deviceID]' value='[daikibo-telemetry-data.json].[deviceID]' />
+          <map key='[deviceType]' value='[daikibo-telemetry-data.json].[deviceType]' />
+          <map key='[factory]' value='[daikibo-telemetry-data.json].[location.factory]' />
+          <map key='[section]' value='[daikibo-telemetry-data.json].[location.section]' />
+          <map key='[status]' value='[daikibo-telemetry-data.json].[data.status]' />
+          <map key='[temperature]' value='[daikibo-telemetry-data.json].[data.temperature]' />
+          <map key='[timestamp]' value='[daikibo-telemetry-data.json].[timestamp]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>Document Index (generated)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Document Index (generated)]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>Document Index (generated)</remote-alias>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.status</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[status]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>data.status</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>data.temperature</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[temperature]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>data.temperature</remote-alias>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>deviceID</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[deviceID]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>deviceID</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>deviceType</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[deviceType]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>deviceType</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>location.area</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[area]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>location.area</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>location.city</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[city]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>location.city</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>location.country</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[country]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>location.country</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>location.factory</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[factory]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>location.factory</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>location.section</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[section]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>location.section</remote-alias>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>timestamp</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[timestamp]</local-name>
+            <parent-name>[daikibo-telemetry-data.json]</parent-name>
+            <remote-alias>timestamp</remote-alias>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Unhealthy' datatype='integer' name='[Calculation_1022548929208320]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [status]=&quot;unhealthy&quot; THEN 10 ELSE 0 END' />
+      </column>
+      <column aggregation='Sum' datatype='integer' name='[Document Index (generated)]' role='dimension' type='ordinal'>
+        <desc>
+          <formatted-text>
+            <run>Document Index (generated)</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='daikibo-telemetry-data.json' datatype='table' name='[__tableau_internal_object_id__].[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]' role='measure' type='quantitative' />
+      <column caption='Area' datatype='string' name='[area]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>location.area</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>location.city</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>location.country</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Device ID' datatype='string' name='[deviceID]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>deviceID</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Device Type' datatype='string' name='[deviceType]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>deviceType</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Factory' datatype='string' name='[factory]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>location.factory</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Section' datatype='string' name='[section]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>location.section</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Status' datatype='string' name='[status]' role='dimension' type='nominal'>
+        <desc>
+          <formatted-text>
+            <run>data.status</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Temperature' datatype='real' name='[temperature]' role='measure' type='quantitative'>
+        <desc>
+          <formatted-text>
+            <run>data.temperature</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <column caption='Timestamp' datatype='real' name='[timestamp]' role='measure' type='quantitative'>
+        <desc>
+          <formatted-text>
+            <run>timestamp</run>
+          </formatted-text>
+        </desc>
+      </column>
+      <group caption='Action (Factory)' hidden='true' name='[Action (Factory)]' name-style='unqualified' user:auto-column='sheet_link'>
+        <groupfilter function='crossjoin'>
+          <groupfilter function='level-members' level='[factory]' />
+        </groupfilter>
+      </group>
+      <folders-common>
+        <folder name='Daikibo-Telemetry-Data'>
+          <folder-item name='[Document Index (generated)]' type='field' />
+          <folder-item name='[deviceID]' type='field' />
+          <folder-item name='[deviceType]' type='field' />
+        </folder>
+        <folder name='Data'>
+          <folder-item name='[status]' type='field' />
+        </folder>
+        <folder name='Location'>
+          <folder-item name='[area]' type='field' />
+          <folder-item name='[city]' type='field' />
+          <folder-item name='[country]' type='field' />
+          <folder-item name='[factory]' type='field' />
+          <folder-item name='[section]' type='field' />
+        </folder>
+      </folders-common>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/aj149/AppData/Local/Temp/TableauTemp/#TableauTemp_1r6gmjn1q4pcrr14plfd21gv7jr0.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/18/2026 11:04:40 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <cols>
+            <map key='[Document Index (generated)]' value='[Extract].[Document Index (generated)]' />
+            <map key='[area]' value='[Extract].[location.area]' />
+            <map key='[city]' value='[Extract].[location.city]' />
+            <map key='[country]' value='[Extract].[location.country]' />
+            <map key='[deviceID]' value='[Extract].[deviceID]' />
+            <map key='[deviceType]' value='[Extract].[deviceType]' />
+            <map key='[factory]' value='[Extract].[location.factory]' />
+            <map key='[section]' value='[Extract].[location.section]' />
+            <map key='[status]' value='[Extract].[data.status]' />
+            <map key='[temperature]' value='[Extract].[data.temperature]' />
+            <map key='[timestamp]' value='[Extract].[timestamp]' />
+          </cols>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Document Index (generated)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Document Index (generated)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Document Index (generated)</remote-alias>
+              <ordinal>0</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>160704</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>data.status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>data.status</remote-alias>
+              <ordinal>1</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>data.temperature</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[temperature]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>data.temperature</remote-alias>
+              <ordinal>2</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>deviceID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[deviceID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>deviceID</remote-alias>
+              <ordinal>3</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>36</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>deviceType</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[deviceType]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>deviceType</remote-alias>
+              <ordinal>4</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>9</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>location.area</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[area]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>location.area</remote-alias>
+              <ordinal>5</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>location.city</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[city]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>location.city</remote-alias>
+              <ordinal>6</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>location.country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>location.country</remote-alias>
+              <ordinal>7</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>location.factory</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[factory]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>location.factory</remote-alias>
+              <ordinal>8</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>location.section</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[section]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>location.section</remote-alias>
+              <ordinal>9</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>timestamp</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[timestamp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>timestamp</remote-alias>
+              <ordinal>10</ordinal>
+              <family>daikibo-telemetry-data.json</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6714</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='false' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Canada&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='daikibo-telemetry-data.json' id='daikibo-telemetry-data.json_8469EE73338D4A28BE04D6E55BE369F9'>
+            <properties context=''>
+              <relation connection='semistructpassivestore-direct.18dvolu1yghdc013e3ss51agsl09' name='daikibo-telemetry-data.json' table='[daikibo-telemetry-data.json]' type='table' />
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Downtime Per Factory'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='daikibo-telemetry-data' name='federated.0mnqosp1nxgh7p11igjuw1588rs1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mnqosp1nxgh7p11igjuw1588rs1'>
+            <column caption='Unhealthy' datatype='integer' name='[Calculation_1022548929208320]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [status]=&quot;unhealthy&quot; THEN 10 ELSE 0 END' />
+            </column>
+            <column caption='Factory' datatype='string' name='[factory]' role='dimension' type='nominal'>
+              <desc>
+                <formatted-text>
+                  <run>location.factory</run>
+                </formatted-text>
+              </desc>
+            </column>
+            <column-instance column='[factory]' derivation='None' name='[none:factory:nk]' pivot='key' type='nominal' />
+            <column caption='Status' datatype='string' name='[status]' role='dimension' type='nominal'>
+              <desc>
+                <formatted-text>
+                  <run>data.status</run>
+                </formatted-text>
+              </desc>
+            </column>
+            <column-instance column='[Calculation_1022548929208320]' derivation='Sum' name='[sum:Calculation_1022548929208320:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:factory:nk]' value='168' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:factory:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mnqosp1nxgh7p11igjuw1588rs1].[sum:Calculation_1022548929208320:qk]</rows>
+        <cols>[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:factory:nk]</cols>
+      </table>
+      <simple-id uuid='{EE6E006E-DA58-42E2-B381-BE00F5B0E276}' />
+    </worksheet>
+    <worksheet name='Downtime Per Machine'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='daikibo-telemetry-data' name='federated.0mnqosp1nxgh7p11igjuw1588rs1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0mnqosp1nxgh7p11igjuw1588rs1'>
+            <column caption='Unhealthy' datatype='integer' name='[Calculation_1022548929208320]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [status]=&quot;unhealthy&quot; THEN 10 ELSE 0 END' />
+            </column>
+            <column caption='Device Type' datatype='string' name='[deviceType]' role='dimension' type='nominal'>
+              <desc>
+                <formatted-text>
+                  <run>deviceType</run>
+                </formatted-text>
+              </desc>
+            </column>
+            <column-instance column='[deviceType]' derivation='None' name='[none:deviceType:nk]' pivot='key' type='nominal' />
+            <column caption='Status' datatype='string' name='[status]' role='dimension' type='nominal'>
+              <desc>
+                <formatted-text>
+                  <run>data.status</run>
+                </formatted-text>
+              </desc>
+            </column>
+            <column-instance column='[Calculation_1022548929208320]' derivation='Sum' name='[sum:Calculation_1022548929208320:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:deviceType:nk]' value='105' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:deviceType:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#a0cbe8' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0mnqosp1nxgh7p11igjuw1588rs1].[sum:Calculation_1022548929208320:qk]</rows>
+        <cols>[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:deviceType:nk]</cols>
+      </table>
+      <simple-id uuid='{3D8D9327-B3AA-49F0-A400-D9D43199A185}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='860' maxwidth='1420' minheight='560' minwidth='1420' sizing-mode='range' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98140' id='10' param='horz' type-v2='layout-flow' w='98874' x='563' y='930'>
+            <zone h='98140' id='7' param='horz' type-v2='layout-flow' w='98874' x='563' y='930'>
+              <zone h='98140' id='5' type-v2='layout-basic' w='98874' x='563' y='930'>
+                <zone h='49070' id='3' name='Downtime Per Factory' w='98874' x='563' y='930'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='49070' id='8' name='Downtime Per Machine' w='98874' x='563' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='12' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98140' id='11' param='vert' type-v2='layout-flow' w='98874' x='563' y='930'>
+                <zone fixed-size='280' h='49070' id='3' is-fixed='true' name='Downtime Per Factory' w='98874' x='563' y='930'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49070' id='8' is-fixed='true' name='Downtime Per Machine' w='98874' x='563' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{456F5F39-1ED1-4774-BD0E-2ECA0E27828E}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Downtime Per Factory'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:factory:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:factory:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{938C51E1-FB5C-4EC7-A63E-D16816C3C0E7}' />
+    </window>
+    <window class='worksheet' name='Downtime Per Machine'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:deviceType:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:deviceType:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{7BBE40DA-3E51-4AAD-9DCA-5B117C3F9F51}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Downtime Per Factory'>
+          <zoom type='entire-view' />
+          <selection-collection>
+            <tuple-selection>
+              <tuple-reference>
+                <tuple-descriptor>
+                  <pane-descriptor>
+                    <x-fields>
+                      <field>[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:factory:nk]</field>
+                    </x-fields>
+                    <y-fields>
+                      <field>[federated.0mnqosp1nxgh7p11igjuw1588rs1].[sum:Calculation_1022548929208320:qk]</field>
+                    </y-fields>
+                  </pane-descriptor>
+                  <columns>
+                    <field>[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:factory:nk]</field>
+                    <field>[federated.0mnqosp1nxgh7p11igjuw1588rs1].[sum:Calculation_1022548929208320:qk]</field>
+                  </columns>
+                </tuple-descriptor>
+                <tuple>
+                  <value>&quot;daikibo-shenzhen&quot;</value>
+                  <value>420</value>
+                </tuple>
+              </tuple-reference>
+            </tuple-selection>
+          </selection-collection>
+          <highlight field='[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:factory:nk]'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Downtime Per Machine'>
+          <zoom type='entire-view' />
+          <highlight field='[federated.0mnqosp1nxgh7p11igjuw1588rs1].[none:deviceType:nk]'>
+            <bucket-selection />
+          </highlight>
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{C15820CD-BA18-4F07-9482-7C2E1C2E0B6D}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAUHUlEQVR4nO3d6XMUd37H8Xf3nBqNRtJIQgcIifuUDcZgjDmMsXFlbWe92WwKqpLKk1T+
+      hTzLk1Se5EEebKpSlVQ2m0qc9dZmDzs2ZGMbYw4bbG4EBiEhdCGNhpE099XHLw8QMhjPbgTS
+      iKG/ryej6enp+aqnPtO/7v79ujWllEIIh9IXugAhFpIEQDiaBEA4mgRAOJoEQDjaAwFIJybo
+      7u4mOpmck4VHx6Ozmn98dIju7itMJtO/d95iNkV3dzfd3d2kssVHLVE43AMB6Dl7lLE0XL94
+      iv85ehoAZdtYlvV7F3RvnjOfHCHxrWn3//3ANNPk/oOwRz87Cii+OvLfXB2aBBSmaX7n500O
+      XObywMQD02zbfmi+QvQGJy8PzTw3TRM57ivucX97wqp1XSyr6+L999+jmIryiw+P0RKuoqZ1
+      DdHB67z11pv8/d/+DX/5V3/N8Y8Os76lis9uZmnzpqlb+xIXzn7JrXyOHdt2cuXyRVrbqvjx
+      3/0nG55t48ZAhtWdQVx16wiat0nbXsYiMQ786G00wO2vpquri6U1JudiCW6d/Zj6phYyto9G
+      O05vskhbWye7tj4DQOeKtXStbwHg9IkjZAomti9M1+IAxy/doqmpkZrcEF/0ZKnx7CI9doO8
+      FmAsEuPgwTf4l3/4Z2qbOqivsdmy9y3M4fMMax1sXd1c1i9BLJyHAvANjd5LZ3npD37Isjqd
+      Qx9+SGu1i5u3etiycw/nL/WgaR6Ustm2ax/r/WMcuppkY9cmNrzxPeqAS9O/yCs3bGLf6xso
+      HLrKvtc3cPjQVUaifSxdsRYzPkHChDo3GJkEJ04cJ1fU2PdyJ/94LE6osZU742M0NLjYtP0V
+      1jQHZyo89r/vM3QpxCvfexvTMDEtxfjtEYoJDz/6wZtoQD4SIhGu4tl1yzh08xpvvLmHrz8/
+      zOCUTU3jEg4c+D5mNsahY5/jtVPsf2Pb/K5x8UR5aCc4GZ/k8pkvcFU3sLizk54rV0jGRtD8
+      9Wzauol3/uMw23btIXLuPZpWbX5ogYGARuxOCqNE0+WecLiB9c9uYfee3VRNx9BTXcuuXbvZ
+      v28XLlcNTc21vPDidrY99yzgprY2+MAy9rz+fQ4ePEizL8V4NsC2TRvRNY32hgCX+m4Ti8Vw
+      +6tJTsQwDAPbyJMpGNwcS9Mc0qmtrQXAHWjEVYiAtwbXI65IUaHUfZKTUXX27Fl1c/D2zLRb
+      PVfU8S/OKNO++3xgYEAppdTIwIAybKWyyUmVLlhKGVkVi6eVbRbU6c9PqjtTaRWLxZRShorF
+      4g89WkZenf3ytLp+c3Dms6LR6P3lqOTEuDp16pSKTCRUcjKmCtY3rxXScRVPF2aeX798Tp2/
+      cmP6M23Vc/Wi6r7eN/Na78CoMnIpdezop2ooElNKWSoWm5x5/5lPD6vByZwSzqIpJX2BUpPj
+      XO2PsP35Zxe6FFFmEgDhaHIiTDiaBEA4mgRAPDWMfIbBwUEyeeOB6cq2sUu09H/HeQAhKsvI
+      1dNcSdWxzePiy6+vs+G55+m5dB4rHeW2q4O1izx4q+vwGVOMxVJ0vfCSbAHE0yWZiBOfSuDz
+      mXz8619Ss2wL61a0s27dOpraWxi5dYOrNwbZuWMzH/zbP8kWQDw96lqXsX/NUlzJYcanqnlx
+      3+sM95+ldd1aEjf7UFUaiztWEqpy4/LV4qlvnPvDoLZto+uyYRFPNjOXIpoy5y4ASils28a2
+      bTRNm4tFCjHvZtUEUoVJLvRMsHJ5G4O9PbgCIbwUSWYtNm3uwuW625Pm3qMQT7pZBcCy3YSC
+      HianRgnWtgNpoIr2WsgCwd/zfiGeNLNqrFtKR1cWul6DUYxiaTq6ZhEtGlTPV4VCzKM53wm2
+      LEuaQKJiyOEa4WgSAOFoEgDhaBIA4WgSAOFoEgDhaBIA4WgSAOFoEgDhaLMeD2DkMxial2J6
+      CldVLV6KJHIWixrq5qM+IebVLAOgGOy/ih3ogGIWiAPgAYyGOjxzXp4Q82tWAYiPD1PESy4T
+      p94fgunrLPsBQyn06fEAcqkhUSlm3xnOyjKRgmwigssXxI1JumCxvKP97svSGU5UEOkNKhxN
+      jgIJR5MACEeTAAhHkwAIR5MACEeTAAhHkwAIR5MACEeTAAhHkwAIR5MACEcr2RvUyk7x8clz
+      VPn9bN2+nYDXjZHPMDQaoS68iFzizgPjAZZ3LCln3ULMiZIBUGgYhSz1DYu4euUKW5/bhMdf
+      jVeHdDqGZfkhnSDH3e7QOaXwSndoUWFKbwGMLNm8RTKd4bU9LwJgGgZti5fQc7MXj0sHLAAM
+      wKVpcnl0UXFKBMDi+JFPiMV1wovum2wbDN6O0L50FcXMFC5fIx4MUgULb1nKFWJulRwPYKZj
+      xMwgxcQ4Szs6/t8LlPEAopKUbAL1XP6KC+MuWsI1swqAEJWkRABMRmJ5AgoKRlV5KxKijEqc
+      B3Dz8q6tDEcmSCbi5a1IiDIqeSJM03U2P/ssbq/s3oqnV8kAWLaGFw9r1q8sZz1ClFXJALjc
+      bvp6uuntGypnPUKUVckAKNvEU1NDyC87weLpVSIA906EZcpbjRBlViIALl554wd0ttaWtxoh
+      yqzkibBicgxV3craVdLLUzy9Sgbg5mCUsb5reFw27W0t5axJiLIpGYCOVRtZvGIDn3x6FNgG
+      gFnIMDAcQek6+cQUrkAIL0WSWYtNm7tkdI2oOCUDcOXiGSZSBYJ133QHdfsCaHaR+qYwSYJA
+      GqiivRYyShGQ8QCiwpQMwIt7XntoWubOCEnDTa3txyiOoPuCeDCIFmzWaxqajAcQFUYujy4c
+      TZrtwtEkAMLRJADC0SQAwtEkAMLRJADC0SQAwtEkAMLRJADC0SQAwtEkAMLRSnaGE5XDyqew
+      CumFLqPsNJcXT7DhsZYxqwDYRp4TX11gz0sv0H3hoowHeEJYhTTFRGShyyg7ly9Y3gDoHj+t
+      ixqALMHadmQ8wJPBtu2FLmFBKKUwTfOxljGrABiFLPGpOOOxRoxiVMYDPCFs3ZnbXk3TcLsf
+      rxUv4wGeAsXEmGObQFXNqx5rGc786RBimgRAOJoEQDiaBEA4mgRAOJoEQDiaBEA4mgRAOJoE
+      QDjaY/cG7ev5+pE6wxUNE8O0HvfjK45L1/H7PAtdhpj22AFwee52hssCwVm8L5HOcWcq9bgf
+      X3ECfi+dbY0LXYaY9thNIF2ziBYNqueiGiHK7LG3AB3L5DaqonLNWW9QpRT29HgA3aHdc+ea
+      rMu5U2pdznl3aKUUmqbN5SIdS9bl3Cm1Luf852XBvrBsjLGEMf3EJJnMEomMAZBMJhmLPNxf
+      PjEWIfsdixobGiaXT5MtLuxIq/lcl/evj2I2ydT4GAkDMPMkEzHGYg+vmTtjI4zdmfzWVIt4
+      /FEOZtgkk+Ubx1xqXc75FmAhjA0PkEveQTWsYWrwMk1LO7GyHrKpYRqXrCCbnCIVnwBvDQG3
+      RSZr0bGinez4HaZcOlVWkXhWUVcXYmJ0gOpgA23NPjKGl/GkQW3Aw8rO9oX+N+fMzRvXuZPI
+      8syaTs58dYHlK5eBppO0YGnITTRnE40kaWwIUkhNoTwBFi8K0z84QOeylUSH+1FVIVQuR2Nz
+      mOGhCcINAYxsBrcnSNqlU6MrdF2nLhRkMp4gFRvHXVeHu+ghr1vUhaqx80WUx4+ucqTiGXR/
+      gI3rVpd1XTwVDcxCoYjb7SY2NkIg3ISZz2GZNoV8HtMwMS0TTXeha2ArcOsaVcEQPq8bl66j
+      lEUiEcfl9tK8uJ1qvwdlm1iWRdvS5bi1p2vMbdEwcLt1RkZGaayrJl80sVHk8wXMYhHTVtOj
+      +hRoLjRsauvqqQnV0VgN8YIbzbZQaPgDQXwesCwbr9eNacDKVcup9kDO0gnV1uNyu2lvbqJ1
+      WQdmLkciHsft9WIpN0ZiFF+oCU13oy3Ab/FTsQUAhW3f/cUptbOjbBs0HVAopWbmuTe/bdto
+      uo4TWtxK2SiloWmgFOj6w//1/esFTUO/rwlx77V761QpG13XsCyFy3V3vY4P91PV1EHI//Dw
+      2Pu/o76+PlasXImybTRNK3sT+ikJgBCP5qloAgnxqCQAwtEkAMLRJADC0SQAwtEeCEDvxZP8
+      5N/f5Ve//g1jk492li4yOERh+u9LFy/N6r2fHPoV7777c379/ofkjN99cGpy6Co/+cXhmef/
+      9a8/pjfyO2rOR/jt0fMzT2MjfYzEnHdFZfGgB3qDJicivPKHB+kMGfz8F+9x8MAf8+XJz0hk
+      Tbbv2sv4yC1WrVrF5ydPsmPnTvp6e2mq8XD++hDFXJZtu/fw/rvvUL/xGXZs20mwphrIc+Tw
+      MSzdoqqmnlwqzsZtu6lRCc5c7qW2sZktXWsBiBcUBw8eIB+5xmfne1lZk2M0OkHHuufw5SYo
+      unSGIil2bn2GYjpONpUiUbQJFKNMJYokcyZ9X19kKDJBuLWTTetWcOHLk9xJ5Ni5o4v+65c5
+      YsVYunoTrQE/pttN77Vubo9FKWo+Xtu7kxvd54nE4qzsep7FjaGF+E5EGX1nE0jTPQQDPsau
+      nUI1rue1V3Zy9MgR+q59TdHM0HfxLDeiWW7c6GXq9k1ql25k/wurOX1pgI1dm9j/5pssWVTH
+      9Z4eIE8q72X//u3cGc+zf/8LXDh9ic++OMfevXuYGLhBbvrH3sgmOX36FIeOnmXd8kau9UXY
+      /fJeLn11nNs3r/Ll9QgvbX1mps6t257h7Jluzp+5zNYXNgGwbPV6lncs5cypL5gavMyUq4X9
+      r+3D74Lm9pXse/U1ei6fIR0d5PZUnmvXb7Bj916qMgmSVpobQ3H27N3LuS+OzfvKFwuvxD6A
+      Il8okkpmCDfUobn9uDB4bk0z7713hN0H/pzBMx/hDbUCUBUIoOvazGXRv31qzevzgq7jn37U
+      lCJ+Z5QTx4/jrannXk8DT1UNW7Y8zw8O/CkdYTf9fX0cP36CliUrADe7dr34wJlaT7AVMx0h
+      aWrU+e6+8sFvfkVRuQgE/KQTU9Q3NoGmo2tQVVUFPHi20e3143Xr6JqGMrL0Tn/m4k4Z5+AE
+      DzSBgvVNXPj8Yy4Vkmzb/SpLw17e/+BD+rxuVj3zIs3tdSSO/4xljfVcSUyy7eW3sEcuoXt1
+      cPsJh3RWtS/j0w9/y0s7dtAQDgNuwuHQQ4+rOrbQH0mhmQpt+mx5U9MiPJ7p8bKuEJu6OkHT
+      MAyD2vow3vvi6q0OEfS68TdWk/O14PckCfrd1AQDDA8NoLt9tG98kcsfHGaqr5qt27cQrr87
+      aLMhHMZbXU3Q68ZoCAMQCodx+xexaU0LmgZFB45XdiLpCiEcTQ6DCkeTAAhHkwAIR5MACEeT
+      AIgKluFnP32HIye/AsBW34zcu3O7n2ThmzltZYOV45fv/JTffHRyZrocBRIVLM7hQ1fxW5Pk
+      fBAdHqe2uZ1ljV4mEkm0QAuFYg69mGJsdJy3/+wvGDt7iKoNb3DlxAdUVfllCyAqW+/VC4zm
+      TLRMkqJtsWVDO789d5u2GjeWbaNrOrn03dfuv51yZ2OAjBaULYB4ety9Ra+OZdkzt+q1LQvd
+      5Xro9r1Xzpygac0L83NlOLmYk6gUs7s2qCpyq3+UhuZFJCciuKpq8VIkkbNY3rFkJmFyo2xR
+      KWYVADMVI5Y1WOS2KFp+SCfIAX4gP/0oRCWZ1U6w8jewZeNKhm7dwrIMLMvCsiwMy5K9aVGR
+      ZrUFcOkag7f6WbpsPflUDJevEQ8GqYKFd74qFGIezflRoG/vbQvxJJOWi3A0CYBwNAmAcDQJ
+      gHA0CYBwNAmAcDQJgHA0CYBwNAmAcLRZ3yl+fPgGRW8L+anhB3qDbli7aj7qE2JezSoARi5J
+      zrQoWgk8viY0O4OBTpNPI60UVdPjAWSMjagUswpAwbBwYzORMfEYk+hePx4MkkWbjZom4wFE
+      xXnkznD3j/y6/7aj0hlOVJJZ7wPcc/+9eGUIpKhUchRIOJoEQDiaBEA4mgRAOJoEQDiaBEA4
+      mgRAOJoEQDiaBEA4mgRAOFrJAFjZKc519zx002shnialO8MpxcmPfsOpaxFeffVVNm9cjZHP
+      MDQaQeEil5jEFQjhpUgya7Fpcxc60hlOVJaSneHMXByjuo0Df7KDuppqADz+alx2AcvjIVjb
+      DqSBKtprIaMUARkPICpMyQAUk2OMxwu0ZLK0t7UAkM8ksXU/Lt1HMRdF9wXxYBAt2KzXNDQZ
+      DyAqTIkAWJy+2I/PMBkZ9bJu1XIA/NUhli8PTc+zuDwVCjGPSuwEu2irc5HRaxi9PVzeioQo
+      oxJbAJtMUacu4KFteVd5KxKijEoeBm3pWEEq0s/13v5y1iNEWZUIgE6tK0PK28yicLC8FQlR
+      RiWPAgXbNvC9F2oYTxVKzSJExSvZBErevsrRY1/Td3ugjOUIUV4lAxBa0kVro0FrfWs56xGi
+      rEoGIDt+nZgK0xQOlZpFiIpXIgD3ToRNMTI6Xt6KhCijkifCtm9eTSxtlLcaIcqsZBPIF6zD
+      h1XOWoQou5KHQc+e76apsZZsNjszzSrmuDU0Sn3jInKJOw9cHn15x5KyFCzEXCoZgKaWNgJ5
+      k3OXrs5M09w+lrQ0MhyN4KIa0glygB/IKYVXukOLClMyAIHqIC6vzQ//6O2ZaVYuQX8kxfqV
+      HfT2jsF0E8kAXHJ5dFGBSgagpa39oWlK8+DTTWJTecJ1Ply+RjwYpAoW3nktU4j58cj3ByhF
+      hkSKSiJXhRCOJgEQjiYBEI4mARCOJgEQjiYBEI4mARCOJgEQjiYBEI4mARCOJgEQjja7ACib
+      vr6bAIwM9jMWnWAiOkb/4Mh81CbEvCvZG/S72KZBtlgE8hQtv4wHEBVvVgHQPT78HhegY1kG
+      Mh5AVLpZBcAoZHHpLsZjGRkPIJ4K/wddL+CQdcnppgAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Downtime Per Factory' width='192'>
+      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
+      fepNk4X5HP8PFjCboc+vv60AAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Downtime Per Machine' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
